@@ -72,6 +72,9 @@ Academic Services
 1. Reviewer for IEEE Transactions on Consumer Electronics (**TCE**)
 1. Reviewer for Results in Engineering
 1. Reviewer for Journal of Traffic and Transportation Engineering (English Edition)
+1. Reviewer for IEEE Journal of Selected Topics in Signal Processing (**J-STSP**)
+1. Reviewer for Multimodal Transportation 
+1. Reviewer for Frontiers of Computer Science (**FCS**)
 1. Reviewer for Journal of Big Data
 1. Reviewer for Cluster Computing
 1. Reviewer for Pervasive and Mobile Computing

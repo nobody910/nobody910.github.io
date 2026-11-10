@@ -10,12 +10,12 @@ redirect_from:
 
 ---
 
-I am a PhD student in the [Networked Systems Security (NSS) Group](https://nss.proj.kth.se/) and the [Department of Computing and Learning Systems (CLS)](https://www.kth.se/cls). at [KTH Royal Institute of Technology](https://www.kth.se/), Sweden, supervised by [Prof. Panos Papadimitratos](https://people.kth.se/~papadim/). I am funded by [WASP](https://wasp-sweden.org/), i.e., Wallenberg AI, Autonomous Systems and Software Program. I was a visiting PhD student in [Prof. Dawn Song](https://dawnsong.io/)'s group at [UC Berkeley](https://www.berkeley.edu/), CA, USA. I received my master's degree and my B.Eng. degree from the School of  Intelligent Systems Engineering, [Sun Yat-sen University](https://www.sysu.edu.cn/), China. 
+I am a PhD student in the [Networked Systems Security (NSS) Group](https://nss.proj.kth.se/) and the [Department of Computing and Learning Systems (CLS)](https://www.kth.se/cls) at [KTH Royal Institute of Technology](https://www.kth.se/), Sweden, supervised by [Prof. Panos Papadimitratos](https://people.kth.se/~papadim/). I am funded by [WASP](https://wasp-sweden.org/), i.e., Wallenberg AI, Autonomous Systems and Software Program. I was a visiting PhD student in [Prof. Dawn Song](https://dawnsong.io/)'s group at [UC Berkeley](https://www.berkeley.edu/), CA, USA. I received my master's degree and my B.Eng. degree from the School of  Intelligent Systems Engineering, [Sun Yat-sen University](https://www.sysu.edu.cn/), China. 
 
 I'm always delighted to collaborate, discuss, chat, and learn from different minds! So please feel free to contact me via email (shengliu@kth.se), WeChat (nobody-910), or any other convenient means of communication!
 
 My current **research interests** focus on the intersection between: 
-* trustworthy AI (e.g., federated learning, world models, and agentic AI)
+* trustworthy AI (e.g., federated learning, world models, and LLM agents)
 * intelligent transportation (e.g., autonomous driving)
 * security and privacy (e.g., data poisoning attacks)
 
@@ -97,6 +97,9 @@ Academic Services
 1. Reviewer for IEEE Transactions on Consumer Electronics (**TCE**)
 1. Reviewer for Results in Engineering
 1. Reviewer for Journal of Traffic and Transportation Engineering (English Edition)
+1. Reviewer for IEEE Journal of Selected Topics in Signal Processing (**J-STSP**)
+1. Reviewer for Multimodal Transportation 
+1. Reviewer for Frontiers of Computer Science (**FCS**)
 1. Reviewer for Journal of Big Data
 1. Reviewer for Cluster Computing
 1. Reviewer for Pervasive and Mobile Computing

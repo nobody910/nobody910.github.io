@@ -140,7 +140,7 @@ Hobbies
 
 ---
 
-<div style="width: 250px; max-width: 100%; margin: 30px auto; text-align: center; clear: both;">
+<div style="width: 350px; max-width: 100%; margin: 30px auto; text-align: center; clear: both;">
   <script type="text/javascript"
           id="mapmyvisitors"
           src="https://mapmyvisitors.com/map.js?d=DFwGdBgdSUShYvOnYAscu5z4ODYbNxBFyqKvbkjKBDc&cl=ffffff&w=a">

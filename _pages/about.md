@@ -139,5 +139,4 @@ Hobbies
 
 ---
 
-<script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=DFwGdBgdSUShYvOnYAscu5z4ODYbNxBFyqKvbkjKBDc&cl=ffffff&w=a"></script>
 
